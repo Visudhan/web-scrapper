@@ -1,0 +1,19 @@
+# Python Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output files
+jobs_output.csv
+jobs_output.json
+
+# Environment
+.venv/
+env/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
